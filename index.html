@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel website landing page</title>
+
+    <!-- FAVICON ICON -->
+     <link rel="icon" type="image/png" href="images/favicon.png">
+
+     <!-- Bootstrap link -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+      <!-- Font Awesome Link -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+
+     <!-- Swiper's link -->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+       
+     <!-- Custom Css links -->
+      <link rel="stylesheet" href="css/responsive-style.css"/>
+      <link rel="stylesheet" href="css/style.css"/>
+
+</head>
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="100">
+
+   <!-- Navbar Section Start -->
+    <header class="header_wrapper">
+
+        <nav class="navbar navbar-expand-lg">
+       <div class="container">
+       <a class="navbar-brand" href="#"><img src="images/logo.png" class="img-fluid" alt="logo"></a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+
+      <!-- <span class="navbar-toggler-icon"></span> -->
+       <i class="fa-solid fa-bars-staggered" class="navbar-toggler-icon"></i>
+
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#home">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#about">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#rooms">Rooms</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#services">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#team">Team</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#gallery">Gallery</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#price">Price</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#blog">Blog</a>
+        </li>
+        <li class="nav-item mt-3 mt-lg-0">
+          <a class="main-btn" href="#">Book Now</a>
+        </li>
+        
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+    </header>
+   <!-- Navbar Section End -->
+
+   <!-- Banner section Start -->
+   <section id="home" class="banner_wrapper p-0">
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide" style="background-image: url(./images/slider/slider2.webp)">
+                <div class="slide-caption text-center">
+                    <div>
+                    <h1>Welcome to Hotel in Dubai</h1>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusamus autem labore quas ea, sequi perferendis labore.</p>
+                </div>
+                </div>
+            </div>
+            <div class="swiper-slide" style="background-image: url(./images/slider/slider1.webp);">
+                <div class="slide-caption text-center">
+                    <div>
+                    <h1>Welcome to hotel in Dubai</h1>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusamus autem labore quas ea, sequi perferendis  labore.</p>
+                </div>
+                </div>
+            </div>
+        </div>
+    <div class="swiper-pagination"></div>
+</div>
+
+
+<div class="container booking-area">
+    <form class="row">
+        <div class="col-lg mb-3 mb-lg-0">
+            <input type="date" class="form-control" placeholder="Date">
+        </div>
+        <div class="col-lg mb-3 mb-lg-0">
+            <input type="date" class="form-control" placeholder="Date">
+        </div>
+        <div class="col-lg mb-3 mb-lg-0">
+            <select class="form-select">
+                <option selected>Adults</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+            </select>  
+
+        </div>
+        <div class="col-lg mb-3 mb-lg-0">
+            <select class="form-select">
+                <option selected>Children</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+            </select>  
+        </div>
+
+        <div class="col-lg mb-3 mb-lg-0 ">
+             <button type="submit" class="main-btn rounded-2 px-lg-3">Check Availability</button>
+        </div>
+    </form>
+
+</div>
+   </section>
+   <!-- Banner section End -->
+
+   <!-- About section Start  -->
+    <section id="about" class="about_wrapper">
+        <div class="container">
+            <div class="row flex-lg-row flex-column-reverse">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <h3>Welcome to <span>Hotel<br class="d-done d-lg-block"> the haven</span> of your weekend</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt explicabo repellat non. Neque veritatis corporis dolore voluptas cum, in rerum porro quam nisi iste non.</p>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Esse natus commodi exercitationem saepe vitae repudiandae sunt.</p>
+
+                    <a href="#services" class="main-btn mt-4">Explore</a>
+                </div>
+                <div class="col-lg-6 mb-4 mb-lg-0 ps-lg-4 text-center">
+                    <img src="images/about-img.svg" class="img-fluid" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+   <!-- About section End  -->
+
+   <!-- Rooms section Start -->
+     <section id="rooms" class="rooms_wrapper">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-sm-12 section-title text-center mb-5">
+                    <h6>What I can do for you</h6>
+                    <h3>Our  favorite Rooms</h3>
+                </div>
+            </div>
+            <div class="row m-0">
+                <div class="col-md-4 mb-4 mb-lg-0">
+                    <div class="room-items">
+                        <img src="./images/room/room1.webp" class="image-fluid">
+                        <div class="room-item-wrap">
+                            <div class="room-content">
+                               <h5 class="text-white mb-lg-4 text-decoration-underline">Classic Room</h5> 
+                               <p class="text-white">Discover five of our favourite dresses from our new collection that are destined to be worm and loved immediately</p>
+                               <p class="text-white fw-bold mt-lg-3">$149 / per Night</p>
+                               <a class="main-btn border-white text-white mt-lg-4 book-now-btn" href="#" data-bs-toggle="modal" data-bs-target="#bookingModal" data-room="Classic Room">Book now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 mb-lg-0">
+                    <div class="room-items">
+                        <img src="./images/room/room2.webp" class="image-fluid">
+                        <div class="room-item-wrap">
+                            <div class="room-content">
+                               <h5 class="text-white mb-lg-4 text-decoration-underline">Deluxe Room</h5> 
+                               <p class="text-white">Discover five of our favourite dresses from our new collection that are destined to be worm and loved immediately</p>
+                               <p class="text-white fw-bold mt-lg-3">$199 / per Night</p>
+                               <a class="main-btn border-white text-white mt-lg-4 book-now-btn" href="#" data-bs-toggle="modal" data-bs-target="#bookingModal" data-room="Deluxe Room">Book now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 mb-lg-0">
+                    <div class="room-items">
+                        <img src="./images/room/room3.webp" class="image-fluid">
+                        <div class="room-item-wrap">
+                            <div class="room-content">
+                               <h5 class="text-white mb-lg-4 text-decoration-underline">Royal Suit</h5> 
+                               <p class="text-white">Discover five of our favourite dresses from our new collection that are destined to be worm and loved immediately</p>
+                               <p class="text-white fw-bold mt-lg-3">$249 / per Night</p>
+                               <a class="main-btn border-white text-white mt-lg-4 book-now-btn" href="#" data-bs-toggle="modal" data-bs-target="#bookingModal" data-room="Royal Room">Book now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </section>
+   <!-- Rooms section End -->
+
+   <!-- Services section Start -->
+    <section id="services" class="services_wrapper">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 section-title text-center mb-5">
+                    <h6>We Are Here For You</h6>
+                    <h3>Our Awesome Services</h3>
+
+                </div>
+            </div>
+            <div class="row align-items-center service-item-wrap">
+                <div class="col-lg-7 p-lg-0">
+                    <div class="tab-content" id="mytabContent">
+
+                      <div class="tab-pane fade show active" id="spa" role="tabpanel" >
+                        <img src="./images/services/service1.webp">
+
+                      </div>
+
+                      <div class="tab-pane fade " id="restaurant" role="tabpanel">
+                          <img src="./images/services/service2.webp">
+                      </div>
+
+                       <div class="tab-pane fade " id="swimming" role="tabpanel">
+                           <img src="./images/services/service3.webp">
+                       </div>
+                       <div class="tab-pane fade " id="conference" role="tabpanel">
+                        <img src="./images/services/service6.webp">
+
+                       </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 position-relative">
+                    <div class="service-menu-area">
+                        <ul class="nav">
+                            <li>
+                                <a data-bs-toggle="tab" href="#spa" class="active">
+                                    <span class="service-icon">
+                                        <img src="./images/services/service-icon1.webp" alt="">
+                                    </span>
+                                    <h5>Spa, beauty & Health</h5>
+                                    <p><span>Spa and beauty</span> luptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia</p>
+
+                                </a>
+                            </li>
+                            <li>
+                                <a data-bs-toggle="tab" href="#restaurant" >
+                                    <span class="service-icon">
+                                        <img src="./images/services/service-icon2.webp" alt="">
+                                    </span>
+                                    <h5>Restaurant</h5>
+                                    <p><span>Restaurant</span> luptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia</p>
+
+                                </a>
+                            </li>
+                            <li>
+                                <a data-bs-toggle="tab" href="#swimming" >
+                                    <span class="service-icon">
+                                        <img src="./images/services/service-icon3.webp" alt="">
+                                    </span>
+                                    <h5>Swimming Pool</h5>
+                                    <p><span>Swimming</span> luptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia</p>
+
+                                </a>
+                            </li>
+                            <li>
+                                <a data-bs-toggle="tab" href="#conference" >
+                                    <span class="service-icon">
+                                        <img src="./images/services/service-icon4.webp" alt="">
+                                    </span>
+                                    <h5>Conference Hall</h5>
+                                    <p><span>Conference</span> luptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia</p>
+
+                                </a>
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="counter mt-5">
+            <div class="container">
+                <div class="row text-center">
+                    <div class="col-md-3 mb-lg-0 mb-md-0 mb-5">
+                        <h1>
+                            <span id="count-1">0</span>+
+                        </h1>
+                        <p>Happy Clients</p>
+                    </div>
+                    <div class="col-md-3 mb-lg-0 mb-md-0 mb-5">
+                        <h1>
+                            <span id="count-2">0</span>+
+                        </h1>
+                        <p>New Friendship</p>
+                    </div>
+                    <div class="col-md-3 mb-lg-0 mb-md-0 mb-5">
+                        <h1>
+                            <span id="count-3">0</span>+
+                        </h1>
+                        <p>Five Star Rating</p>
+                    </div>
+                    <div class="col-md-3 mb-lg-0 mb-md-0 mb-5">
+                        <h1>
+                            <span id="count-4">0</span>+
+                        </h1>
+                        <p>Served Breakfast</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+   <!-- Services section End-->
+
+   <!-- Team section Start -->
+    <section id="team" class="team_wrapper">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 section-title text-center mb-5">
+                    <h6>What I can do for you</h6>
+                    <h3>Our Special Staff</h3>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card p-0 rounded-3">
+                        <img src="images/team/team1.webp" class="img-fluid rounded-3" alt="team">
+                        <div class="team-info">
+                            <h5>Shirley Gibson</h5>
+                            <p>Manager</p>
+                            <ul class="social-network">
+                                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fab fa-google-plus-g"></i></a></li>
+                                <li><a href="#"><i class="fab fa-vimeo-v"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card p-0 rounded-3">
+                        <img src="images/team/team2.webp" class="img-fluid rounded-3" alt="team">
+                        <div class="team-info">
+                            <h5>Ronald Long</h5>
+                            <p>Chif Reciption Officer</p>
+                            <ul class="social-network">
+                                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fab fa-google-plus-g"></i></a></li>
+                                <li><a href="#"><i class="fab fa-vimeo-v"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card p-0 rounded-3">
+                        <img src="images/team/team3.webp" class="img-fluid rounded-3" alt="team">
+                        <div class="team-info">
+                            <h5>Ashley Sanchez</h5>
+                            <p>Master Chef</p>
+                            <ul class="social-network">
+                                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fab fa-google-plus-g"></i></a></li>
+                                <li><a href="#"><i class="fab fa-vimeo-v"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card p-0 rounded-3">
+                        <img src="images/team/team4.webp" class="img-fluid rounded-3" alt="team">
+                        <div class="team-info">
+                            <h5>Jessica Watson</h5>
+                            <p>Housekeeping</p>
+                            <ul class="social-network">
+                                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fab fa-google-plus-g"></i></a></li>
+                                <li><a href="#"><i class="fab fa-vimeo-v"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+   <!-- Team section End -->
+
+   <!-- Gallery section Start -->
+    <section id="gallery" class="gallery_wrapper">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 section-title text-center mb-5">
+                    <h6>Best Picture of Our Hotel</h6>
+                    <h3>Our Gallery</h3>
+                </div>
+            </div>
+            <div class="row g-0">
+                <div class="col-lg-3 col-md-6 gallery-item">
+                    <img src="./images/gallery/1.webp" class="img-fluid w-100">
+                    <div class="gallery-item-content"></div>
+                </div>
+                 <div class="col-lg-3 col-md-6 gallery-item">
+                    <img src="./images/gallery/2.webp" class="img-fluid w-100">
+                    <div class="gallery-item-content"></div>
+                </div>
+                 <div class="col-lg-3 col-md-6 gallery-item">
+                    <img src="./images/gallery/3.webp" class="img-fluid w-100">
+                    <div class="gallery-item-content"></div>
+                </div>
+                 <div class="col-lg-3 col-md-6 gallery-item">
+                    <img src="./images/gallery/4.webp" class="img-fluid w-100">
+                    <div class="gallery-item-content"></div>
+                </div>
+                 <div class=" col-md-6 gallery-item">
+                    <img src="./images/gallery/5.webp" class="img-fluid w-100">
+                    <div class="gallery-item-content"></div>
+                </div>
+                 <div class=" col-md-6 gallery-item">
+                    <img src="./images/gallery/6.webp" class="img-fluid w-100">
+                    <div class="gallery-item-content"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+   <!-- Gallery section End -->
+
+   <!-- Pricing section Start-->
+    <section id="price" class="price_wrapper">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 section-title text-center mb-5">
+                    <h6>Best & Affordable Price for you</h6>
+                    <h3>Our Pricing</h3>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-mb-6 mb-4">
+                    <div class="card p-4 text-center rounded-3">
+                        <h5 class="text-decoration-underline mb-4">Economic</h5>
+                        <ul class="list-unstyled">
+                            <li>
+                                <p>Flight Ticket (2)</p>
+                            </li>
+                            <li>
+                                <p>Music Concert (30% Off)</p>
+                            </li>
+                            <li>
+                                <p>Restaurant (Snacks)</p>
+                            </li>
+                            <li>
+                                <p>Face Make (No)</p>
+                            </li>
+                        </ul>
+                        <hr/>
+                        <h3>$150<sub class="fs-6 fw-normal">/NIGHT</sub></h3>
+                        <button class="main-btn sign-up-btn" data-plan="Economic">Sign Up</button>
+                    </div>
+                </div>
+                 <div class="col-lg-3 col-mb-6 mb-4">
+                    <div class="card p-4 text-center rounded-3">
+                        <h5 class="text-decoration-underline mb-4">Standard</h5>
+                        <ul class="list-unstyled">
+                            <li>
+                                <p>Flight Ticket (4)</p>
+                            </li>
+                            <li>
+                                <p>Music Concert (Free)</p>
+                            </li>
+                            <li>
+                                <p>Buffet Restaurant</p>
+                            </li>
+                            <li>
+                                <p>Face Make (Yes)</p>
+                            </li>
+                        </ul>
+                        <hr/>
+                        <h3>$249<sub class="fs-6 fw-normal">/NIGHT</sub></h3>
+                        <button class="main-btn sign-up-btn" data-plan="Standard">Sign Up</button>
+                    </div>
+                </div>
+                 <div class="col-lg-3 col-mb-6 mb-4">
+                    <div class="card p-4 text-center rounded-3">
+                        <h5 class="text-decoration-underline mb-4">Premium</h5>
+                        <ul class="list-unstyled">
+                            <li>
+                                <p>Flight Ticket (Unlimited)</p>
+                            </li>
+                            <li>
+                                <p>Free Spa Session</p>
+                            </li>
+                            <li>
+                                <p>All Meals Included</p>
+                            </li>
+                            <li>
+                                <p>Private Pool Access</p>
+                            </li>
+                        </ul>
+                        <hr/>
+                        <h3>$400<sub class="fs-6 fw-normal">/NIGHT</sub></h3>
+                        <button class="main-btn sign-up-btn" data-plan="Premium">Sign Up</button>
+                    </div>
+                </div>
+                 <div class="col-lg-3 col-mb-6 mb-4">
+                    <div class="card p-4 text-center rounded-3">
+                        <h5 class="text-decoration-underline mb-4">Royal</h5>
+                        <ul class="list-unstyled">
+                            <li>
+                                <p>First Class Flight</p>
+                            </li>
+                            <li>
+                                <p>VIP Concert Access</p>
+                            </li>
+                            <li>
+                                <p>Chef’s Special Dinner</p>
+                            </li>
+                            <li>
+                                <p>Personal Butler Service</p>
+                            </li>
+                        </ul>
+                        <hr/>
+                        <h3>$650<sub class="fs-6 fw-normal">/NIGHT</sub></h3>
+                        <button class="main-btn sign-up-btn" data-plan="Royal">Sign Up</button>
+                    </div>
+                </div>
+                 
+            </div>
+        </div>
+    </section>
+   <!-- Pricing section End-->
+
+   <!-- Blog section Start -->
+    <section id="blog" class="blog_wrapper pb-0">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 section-title text-center mb-5">
+                    <h6>Say Hello To Our Visiters</h6>
+                    <h3>Our Blog</h3>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card p-0 border-0 rounded-0">
+                        <img src="images/blog/blog3.jpg" alt="">
+                        <div class="blog-content bg-white p-4">
+                            <h5 class="text-decoration-underline mb-4">Relax Zone</h5>
+                            <h6>By Admin - February 18, 2018</h6>
+                            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Beatae et officia</p>
+                            <a href="#" class="main-btn mt-2">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card p-0 border-0 rounded-0">
+                        <img src="images/blog/blog5.jpg" alt="">
+                        <div class="blog-content bg-white p-4">
+                            <h5 class="text-decoration-underline mb-4">Relax Zone</h5>
+                            <h6>By Admin - February 18, 2018</h6>
+                            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Beatae et officia</p>
+                            <a href="#" class="main-btn mt-2">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="our-partner-slider mt-5">
+            <div class="container swiper our-partner">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="./images/partners/brand1.webp" alt=""></div>
+                    <div class="swiper-slide"><img src="./images/partners/brand2.webp" alt=""></div>
+                    <div class="swiper-slide"><img src="./images/partners/brand3.webp" alt=""></div>
+                    <div class="swiper-slide"><img src="./images/partners/brand4.webp" alt=""></div>
+                    <div class="swiper-slide"><img src="./images/partners/brand5.webp" alt=""></div>
+                    <div class="swiper-slide"><img src="./images/partners/brand6.webp" alt=""></div>
+                </div>
+            </div>
+        </div>
+    </section>
+   <!-- Blog section End -->
+
+   <!-- Footer section start -->
+    <section id="contact" class="footer_wrapper mt-3 mt-md-0 pb-0">
+        <div class="container pb-3">
+            <div class="row">
+                <div class="col-lg-3 col-md-6">
+                    <h5>Hotel Location</h5>
+                    <p class="ps-0">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repudiandae accusamus odio amet consectetur adipisicing.....</p>
+                    <div class="contact-info">
+                        <ul class="list-unstyled">
+                            <li><a href="#"><i class="fa fa-home me-3"></i>No. 96, South City, London</a></li>
+                            <li><a href="#"><i class="fa fa-phone me-3"></i>+1 222 3333</a></li>
+                            <li><a href="#"><i class="fa fa-envelope me-3"></i>info@example.com</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>More Links</h5>
+                    <ul class="link-widget p-0">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Office</a></li>
+                        <li><a href="#">Delivery</a></li>
+                        <li><a href="#">Our Store</a></li>
+                        <li><a href="#">Guarantee</a></li>
+                        <li><a href="#">Buy Gift Card</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>More Links</h5>
+                    <ul class="link-widget p-0">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Office</a></li>
+                        <li><a href="#">Delivery</a></li>
+                        <li><a href="#">Our Store</a></li>
+                        <li><a href="#">Guarantee</a></li>
+                        <li><a href="#">Buy Gift Card</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Newsletter</h5>
+                    <div class="from-group mb-4">
+                        <input type="email" class="form-control bg-transparent" placeholder="enter your email here">
+                        <button type="submit" class="main-btn rounded-2 mt-3 border-white text-white">Subscribe</button>
+                    </div>
+                     <h5>Stay Connected</h5>
+
+                     <ul class="social-network d-flex align-items-center p-0">
+                                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fab fa-google-plus-g"></i></a></li>
+                                <li><a href="#"><i class="fab fa-vimeo-v"></i></a></li>
+                     </ul>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid copyright-section">
+            <p>Copyright <a href="#">&copy; CODE4DUCATION.</a>All Right Reserved</p>
+        </div>
+
+    </section>
+   <!-- Footer section End -->
+
+  <!--Rooms Booking Modal Start-->
+<div class="modal fade " id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content rounded-4 shadow-lg">
+      <div class="modal-header border-0 pb-0 mb-3">
+        <h5 class="modal-title fw-bold" id="bookingModalLabel">Book This Room</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body pt-0">
+        <form id="bookingForm">
+          <div class="mb-3 ">
+            <label class="form-label fw-semibold">Name</label>
+            <input type="text" class="form-control p-2 rounded-3" placeholder="Enter your name" required>
+          </div>
+          <div class="mb-3 ">
+            <label class="form-label fw-semibold">Email</label>
+            <input type="email" class="form-control p-2 rounded-3" placeholder="Enter your email" required>
+          </div>
+          <div class="mb-4">
+                   <label class="form-label fw-semibold">Selected Room</label>
+                   <input type="text" class="form-control p-2 rounded-3" id="selectedRoomInput" readonly>
+            </div>
+
+          <div class="mb-3">
+             <label class="form-label fw-semibold">Check-in Date</label>
+             <input type="date" class="form-control p-2 rounded-3" required>
+           </div>
+           <div class="mb-3">
+              <label class="form-label fw-semibold">Check-out Date</label>
+                <input type="date" class="form-control p-2 rounded-3" required>
+            </div>
+          <button type="submit" class="main-btn w-100 py-2 rounded-3">Confirm Booking</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Rooms Booking Modal End -->
+
+<!-- Signup Modal Start -->
+<div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="signupModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content rounded-4 shadow-lg">
+      <div class="modal-header border-0">
+        <h5 class="modal-title fw-bold" id="signupModalLabel">Sign Up for Plan</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body pt-0">
+        <form id="signupForm">
+          <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control" placeholder="User name" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="Enter email" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Contact No</label>
+            <input type="tel" pattern="[0-9]{10}" placeholder="+91" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Selected Plan</label>
+            <input type="text" class="form-control" id="selectedPlanInput" readonly>
+          </div>
+          <button type="submit" class="main-btn w-100">Create Account</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Signup Modal End -->
+
+<!--  Price Toast Message Popup Start -->
+<div class="position-fixed top-0 end-0 w-100 w-sm-auto p-2 p-sm-3" style="z-index: 9999;">
+  <div id="signupToast"
+       class="toast fade align-items-center text-white bg-success border-0 shadow-sm"
+       role="alert" aria-live="assertive" aria-atomic="true"
+       style="max-width: 300px; margin-left: auto;">
+    <div class="d-flex">
+      <div class="toast-body">
+        <p class="text-white">✅ Thank you for Signing up!</p>
+      </div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+    </div>
+  </div>
+</div>
+<!-- Toast Message End -->
+
+<!-- Booking Toast Message -->
+<div class="position-fixed top-0 end-0 w-100 w-sm-auto p-2 p-sm-3" style="z-index: 9999;">
+  <div id="bookingToast" class="toast fade align-items-center text-white bg-success border-0 shadow-sm"
+       role="alert" aria-live="assertive" aria-atomic="true"
+       style="max-width: 400px; margin-left: auto;">
+    <div class="d-flex align-items-center">
+      <div class="toast-body ">
+        <p class="text-white"> ✅ Thank you! Your booking is Confirmed.</p>
+      </div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto"
+              data-bs-dismiss="toast" aria-label="Close"></button>
+    </div>
+  </div>
+</div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js"></script>
+    <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js"></script> -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <!-- Custom Script Link -->
+     <script src="js/main.js"></script>
+
+</body>
+</html>
